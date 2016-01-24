@@ -77,7 +77,7 @@ Html5: es la quinta revisión importante del lenguaje básico de la World Wide W
 
 ------
 ------
-**2.2	Casos de uso**
+[**2.2	Casos de uso**](https://github.com/52723david/Buscador_Arq_Apli/wiki/Modelado-de-Casos-de-Uso)
 ------
 ------
 **2.3	Diagramas de dominio**
