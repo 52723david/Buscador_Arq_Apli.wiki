@@ -14,4 +14,6 @@
 | 05   | Compartir búsqueda en redes sociales   | Compartir los resultados de las búsquedas en Facebook y Twitter.  | Usuario  | cell 2   |
 | 06   | Visualizar Historial   | Mostrar las fechas y busquedas que ha realizado el usuario .  | Usuario  | cell 2   |
 
+[Atras](https://github.com/52723david/Buscador_Arq_Apli/wiki/Buscador)
+
 ------
