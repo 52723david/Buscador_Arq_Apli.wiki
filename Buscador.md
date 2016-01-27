@@ -6,7 +6,6 @@
 @fdbustamante
 @dfguevara  
 
-[https://git.taw.utpl.edu.ec/dfguevara/gp3.1/blob/master/Base/base.pdf / a / archivo]
 
 ------
 **Propósito del proyecto**
