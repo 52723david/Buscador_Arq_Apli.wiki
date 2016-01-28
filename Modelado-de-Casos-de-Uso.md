@@ -3,6 +3,8 @@
 **2.2	Modelado de Casos de Uso**
 ------
 ------
+**2.2.1	Lista de actores**
+------
 **2.2.1	Lista de casos de Uso**
 
 | Id | Nombre | Descripcion | header 4 | header 5 |
