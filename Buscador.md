@@ -60,6 +60,14 @@ Html5: es la quinta revisión importante del lenguaje básico de la World Wide W
 >-  Refactorización del código, es decir, reescribir ciertas partes del código para aumentar su legibilidad y mantenibilidad pero sin modificar su comportamiento.
 >-  Propiedad del código compartida: en vez de dividir la responsabilidad en el desarrollo de cada módulo e n grupos de trabajo distintos, este método promueve el que todo el personal pueda corregir y extender cualquier parte del proyecto.
 
+>
+| Fases | Entregables| 
+| -------- | -------- |
+|  [Planificacion](https://github.com/52723david/Buscador_Arq_Apli/wiki/Planificacion)   | Historias de usuario ,Documento de Requerimientos |
+|  [Diseño](https://github.com/52723david/Buscador_Arq_Apli/wiki/Dise%C3%B1o)   |  Diagrama de base de datos, Diagrama de casos de uso, Prototipos  |
+|  [Codificacion](https://github.com/52723david/Buscador_Arq_Apli/wiki/Codificacion)   | Programación e Integración   |
+|  [Pruebas](https://github.com/52723david/Buscador_Arq_Apli/wiki/Pruebas)   | Entrega de la aplicacion funcionando   |
+
 ------
 **2.	Documento de diseño**
 ------
