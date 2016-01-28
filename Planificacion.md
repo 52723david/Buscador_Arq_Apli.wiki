@@ -26,11 +26,29 @@
 **Historias de usuario**
 ------
 
->**Historia de usuario numero 1**
+**Historia de usuario numero 1**
+>
+| Historia | Realizar busqueda | 
+| -------- | -------- |
+| Como | usuario  |
+|  Quiero  | poder relaizar busquedas de documentos de planes educativos | 
+|  Para   | mantenerme informado de los planes de estudio | 
 
->**Historia de usuario numero 2**
+**Historia de usuario numero 2**
+>
+| Historia | Registro | 
+| -------- | -------- |
+| Como | usuario  |
+|  Quiero  | registrarme | 
+|  Para   | poder realizar comentarios a busquedas de interes y poder compartir compartir los favoritos | 
 
->**Historia de usuario numero 3**
+**Historia de usuario numero 3**
+>
+| Historia | Ingresar al buscador | 
+| -------- | -------- |
+| Como | usuario  |
+|  Quiero  | ingresar al buscador con usuario y contraseña o logueadome con facebook | 
+|  Para   | realizar comentarios y mantenerme en contacto con otros usuarios que compartan mis intereses| 
 
->**Historia de usuario numero 4**
+
 
