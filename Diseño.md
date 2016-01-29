@@ -8,7 +8,11 @@
 **diagrama de casos de uso**
 ------
 
-**Requerimientos funcionales**
+**Diagrama general**
+
+
+**especificacion de casos de uso**
+
 
 ------
 **Prototipos**
