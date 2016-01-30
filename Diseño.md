@@ -1,8 +1,9 @@
-![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/especif_3.png)
+
 **Diagrama de base de datos**
 ------
 
 **img**
+![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/Database.png)
 
 ------
 **diagrama de casos de uso**
@@ -16,11 +17,10 @@
 
 ![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/especif_2.png)
 
-
+![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/especif_3.png)
 ------
 **Prototipos**
 ------
 
 **imagenes**
-
 
