@@ -1,4 +1,4 @@
-
+![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/especif_3.png)
 **Diagrama de base de datos**
 ------
 
