@@ -1,8 +1,12 @@
 
+***
+
+***
+
 **Diagrama de base de datos**
 ------
 
-**img**
+
 ![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/Database.png)
 
 
@@ -47,3 +51,4 @@
 
 [Atras](https://github.com/52723david/Buscador_Arq_Apli/wiki/Buscador)
 
+[Diagrama de dominio](Diagrama de dominio)
