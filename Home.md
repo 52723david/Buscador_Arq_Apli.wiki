@@ -1,1 +1,122 @@
-Welcome to the Buscador_Arq_Apli wiki!
+![Texto alternativo a la imagen](https://cataleya18.files.wordpress.com/2013/07/logo-utpl.png)
+
+#  BUSCADOR
+
+### Integrantes:
+@fdbustamante
+@dfguevara  
+
+
+------
+**Propósito del proyecto**
+------      
+ 
+>Construir una sistema web, que permita buscar planes de estudios, que se encuentran indexados por Solr, y además construir mecanismo de logeo, y auditoría del sistema.
+
+------
+**1.	Marco Teorico**
+------
+------
+**1.1	Herramientas usadas**
+------
+
+Para el desarollo del buscador fue necesario utilizar las siguientes herramientas que se describen a continiacion:
+
+>-  **NetBeans:** es un entorno integrado de desarrollo o IDE (Integrated Development Environment). En él podemos realizar todas las tareas  asociadas a la programación como: editar el código,  Compilarlo, Ejecutarlo, Depurarlo.
+
+>-  **Mysql:** es un sistema de administración de bases de datos (Database Management System, DBMS) para bases de datos relacionales. Así, MySQL no es más que una aplicación que permite gestionar archivos llamados de bases de datos.
+
+>-  **GlassFihs:** es un servidor de aplicaciones desarrollado por Sun Microsystems que implementa las tecnologías definidas en la plataforma Java EE y permite ejecutar aplicaciones que siguen esta especificación.
+
+------
+**1.2	Tecnologias usadas**
+------
+
+Estas son las siguientes tecnologias usadas:
+ 
+>-  **html5:** siglas deHyperText Markup Language («lenguaje de marcas de hipertexto»), hace referencia al enguaje de marcado para la elaboración de páginas web. Es un estándar que sirve de referencia para la elaboración de páginas web en sus diferentes versiones, define una estructura básica y un código (denominado código HTML) para la definición de contenido de una página web, como texto, imágenes, videos, entre otros.
+Html5: es la quinta revisión importante del lenguaje básico de la World Wide Web, HTML. HTML5 especifica dos variantes de sintaxis para HTML: una «clásica», HTML (text/html), conocida como HTML5, y una variante XHTML conocida como sintaxis XHTML5 que deberá servirse con sintaxis XML (application/xhtml+xml).
+
+>-  **css:**  es un lenguaje utilizado en la presentación de documentos HTML. Un documento HTML viene siendo coloquialmente “una página web”. Entonces podemos decir que el lenguaje CSS sirve para organizar la presentación y aspecto de una página web.
+
+>-  **boostrap:** es un framework CSS que permite dar forma a un sitio web mediante librerias CSS que incluyen tipografías, botones, cuadros, menus y otros elementos que pueden ser utilizados en cualquier sitio web.
+
+>-  **JQuery:** es una biblioteca de JavaScript, creada inicialmente por John Resig, que permite simplificar la manera de interactuar con los documentos HTML, manipular el árbol DOM, manejar eventos, desarrollar animaciones y agregar interacción con la técnica AJAX a páginas web.
+
+>-  **JavaScript:** es un lenguaje de programación, al igual que PHP, si bien tiene diferencias importantes con éste. JavaScript se utiliza principalmente del lado del cliente (es decir, se ejecuta en nuestro ordenador, no en el servidor) permitiendo crear efectos atractivos y dinámicos en las páginas web.
+
+------
+**1.3	Metodologías usadas**
+------
+
+**Desarrollo**
+>La metodologia usada en el presente proyectoen es  XP (Programación Extrema). XP Es una metodología ágil centrada en potenciar las relaciones interpersonales como clave para el éxito en desarrollo de software, promoviendo el trabajo en equipo, preocupándose por el aprendizaje de los desarrolladores, y propiciando un buen ambiente de trabajo.
+
+**Características**
+
+>-  Desarrollo iterativo e incremental: pequeñas mejoras, unas tras otras.
+>-  Pruebas unitarias continuas.
+>-  Corrección de todos los errores antes de añadir nueva funcionalidad. Hacer entregas frecuentes.
+>-  Refactorización del código, es decir, reescribir ciertas partes del código para aumentar su legibilidad y mantenibilidad pero sin modificar su comportamiento.
+>-  Propiedad del código compartida: en vez de dividir la responsabilidad en el desarrollo de cada módulo e n grupos de trabajo distintos, este método promueve el que todo el personal pueda corregir y extender cualquier parte del proyecto.
+
+>
+| Fases | Entregables| 
+| -------- | -------- |
+|  [Planificacion](https://github.com/52723david/Buscador_Arq_Apli/wiki/Planificacion)   | Documento de Requerimientos, Historias de usuario  |
+|  [Diseño](https://github.com/52723david/Buscador_Arq_Apli/wiki/Dise%C3%B1o)   |  Diagrama de base de datos, Diagrama de casos de uso, Prototipos  |
+|  [Codificacion](https://github.com/52723david/Buscador_Arq_Apli/wiki/Codificacion)   | Programación e Integración   |
+|  [Pruebas](https://github.com/52723david/Buscador_Arq_Apli/wiki/Pruebas)   | Entrega de la aplicacion funcionando   |
+
+------
+**2.	Documento de diseño**
+------
+------
+**2.1	Requerimientos de la solucion**
+>
+| Codigo | Requerimientos funcionales | Descripcion |
+| -------- | -------- | -------- |
+|  R1   | Registro de usuarios |Existirán distintos perfiles de usuario: logueado y y no logueado. Los no logueados únicamente podrán visualizar las búsquedas    |
+|  R2   | Guardar busqueda de usuarios  |El usuario registrado podrá guardar todas su búsquedas   |
+|  R3   | Uso de redes sociales   |Los usuarios podrán compartir sus resultados de búsquedas en Facebook.   |
+|  R4   | Registrar acciones de los usuarios   |El sistema a implementar deberá poder guardar la mayor cantidad de acciones que realice el usuario logueado en el buscador    |
+
+
+------
+------
+[**2.2	Casos de uso**](https://github.com/52723david/Buscador_Arq_Apli/wiki/Modelado-de-Casos-de-Uso)
+------
+------
+**2.3	Diagramas de dominio**
+------
+------
+**2.4	Usos de patrones**
+------
+------
+**2.5	Diagramas de secuencia (si fuera necesario)**
+------
+------
+**2.6	Arquitectura del software**
+------
+
+------
+**3.	Documento de diseño**
+------
+------
+**3.1	Estandares de la construccion**
+------
+------
+**3.2	Construccion de proyectos**
+------
+------
+**3.3	Clases**
+------
+------
+**3.4	Interfaz de usuario**
+------
+------
+**3.5	Servicios**
+------
+------
+**3.6	Funcionalidades adicionaeles**
+------
