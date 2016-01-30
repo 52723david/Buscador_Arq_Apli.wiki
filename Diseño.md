@@ -1,9 +1,5 @@
 
-***
-
-***
-
-**Diagrama de base de datos**
+**Diagrama de dominio**
 ------
 
 
@@ -51,4 +47,3 @@
 
 [Atras](https://github.com/52723david/Buscador_Arq_Apli/wiki/Buscador)
 
-[Diagrama de dominio](Diagrama de dominio)
