@@ -5,16 +5,12 @@
 **img**
 ![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/Database.png)
 
-------
-**diagrama de casos de uso**
-------
+
 
 
 ------
 **2.2	Modelado de Casos de Uso**
 ------
-------
-**2.2.1	Lista de actores**
 ------
 **2.2.1	Lista de casos de Uso**
 
@@ -26,6 +22,10 @@
 | 04   | Marcar Favoritos   | Se podrá marcar como favorita una búsqueda que se haya realizado.  | Usuario   | cell 2   |
 | 05   | Compartir búsqueda en redes sociales   | Compartir los resultados de las búsquedas en Facebook y Twitter.  | Usuario  | cell 2   |
 | 06   | Visualizar Historial   | Mostrar las fechas y busquedas que ha realizado el usuario .  | Usuario  | cell 2   |
+
+------
+**diagrama de casos de uso**
+------
 **Diagrama general**
 
 ![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/funcionamiento%20general%20del%20buscador.png)
