@@ -64,7 +64,7 @@ Html5: es la quinta revisión importante del lenguaje básico de la World Wide W
 | Fases | Entregables| 
 | -------- | -------- |
 |  [Planificacion](https://github.com/52723david/Buscador_Arq_Apli/wiki/Planificacion)   | Documento de Requerimientos, historias de usuario  |
-|  [Diseño](https://github.com/52723david/Buscador_Arq_Apli/wiki/Dise%C3%B1o)   | [Diagrama de dominio](https://github.com/52723david/Buscador_Arq_Apli/wiki/Dise%C3%B1o#diagrama-de-dominio), [casos de uso](https://github.com/52723david/Buscador_Arq_Apli/wiki/Dise%C3%B1o/_edit#22---modelado-de-casos-de-uso),  [prototipos](https://github.com/52723david/Buscador_Arq_Apli/wiki/Dise%C3%B1o#prototipos)  |
+|  [Diseño](https://github.com/52723david/Buscador_Arq_Apli/wiki/Dise%C3%B1o)   | [Diagrama de dominio](https://github.com/52723david/Buscador_Arq_Apli/wiki/Dise%C3%B1o#diagrama-de-dominio), [casos de uso](https://github.com/52723david/Buscador_Arq_Apli/wiki/Dise%C3%B1o#22---modelado-de-casos-de-uso),  [prototipos](https://github.com/52723david/Buscador_Arq_Apli/wiki/Dise%C3%B1o#prototipos)  |
 |  [Codificacion](https://github.com/52723david/Buscador_Arq_Apli/wiki/Codificacion)   | Programación e Integración   |
 |  [Pruebas](https://github.com/52723david/Buscador_Arq_Apli/wiki/Pruebas)   | Entrega de la aplicacion funcionando   |
 
