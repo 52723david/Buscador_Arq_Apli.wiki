@@ -144,17 +144,20 @@ Estas son las siguientes tecnologias usadas:
 ------
 ![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/Arquitectura%3FBuscador.png)
 ------
-**3.	Documento de diseño**
+**3.	Documento de contrucción**
 ------
 ------
 **3.1	Estandares de la construccion**
 ------
+>
 ------
 **3.2	Construccion de proyectos**
 ------
+>
 ------
 **3.3	Clases**
 ------
+>
 ------
 **3.4	Interfaz de usuario**
 ------
