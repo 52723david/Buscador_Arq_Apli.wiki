@@ -52,6 +52,11 @@ Para el desarollo del buscador fue necesario utilizar las siguientes herramienta
 6.  Escalable a varios servidores para búsquedas distribuidas.
 7.  Módulos de importación de datos desde bases de datos, e-mail y archivos de texto enriquecido (PDF, Word, RTF).
 8.  Análisis de texto (Tokenización, normalización, etc.)
+>
+**_Integracion_**
+>
+En este esquema, Solr es simplemente el apoyo de la aplicación para búsquedas y no la fuente principal de la información, que sigue siendo la base de datos, es decir, como respuesta a una búsqueda, Solr regresa un conjunto de campos entre los que se encuentra la llave primaria de los elementos que conforman los resultados. Una vez identificada la información requerida, es recuperada de la base de datos usando las llaves primarias devueltas por Solr y desplegada al usuario. (Figura 1)
+
 
 
 >-  **Patrones:**
