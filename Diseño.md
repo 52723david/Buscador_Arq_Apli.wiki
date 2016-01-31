@@ -52,7 +52,7 @@
 
 **Registro de usuarios**
 
-**Registro de usuarios**
+**Logueo con Facebook**
 
 **Resultados de busqueda**
 
