@@ -28,12 +28,6 @@ Para el desarollo del buscador fue necesario utilizar las siguientes herramienta
 
 >-  **GlassFihs:** es un servidor de aplicaciones desarrollado por Sun Microsystems que implementa las tecnologías definidas en la plataforma Java EE y permite ejecutar aplicaciones que siguen esta especificación.
 
-------
-**1.2	Tecnologias usadas**
-------
-
-Estas son las siguientes tecnologias usadas:
- 
 >-  **html5:** siglas deHyperText Markup Language («lenguaje de marcas de hipertexto»), hace referencia al enguaje de marcado para la elaboración de páginas web.
 
 >-  **css:**  es un lenguaje utilizado en la presentación de documentos HTML. Un documento HTML viene siendo coloquialmente “una página web”. Entonces podemos decir que el lenguaje CSS sirve para organizar la presentación y aspecto de una página web.
@@ -43,6 +37,37 @@ Estas son las siguientes tecnologias usadas:
 >-  **JQuery:** es una biblioteca de JavaScript, creada inicialmente por John Resig, que permite simplificar la manera de interactuar con los documentos HTML, manipular el árbol DOM, manejar eventos, desarrollar animaciones y agregar interacción con la técnica AJAX a páginas web.
 
 >-  **JavaScript:** es un lenguaje de programación, al igual que PHP, si bien tiene diferencias importantes con éste. JavaScript se utiliza principalmente del lado del cliente (es decir, se ejecuta en nuestro ordenador, no en el servidor) permitiendo crear efectos atractivos y dinámicos en las páginas web.
+
+>-  **Json:**  (JavaScript Object Notation - Notación de Objetos de JavaScript) es un formato ligero de intercambio de datos. Leerlo y escribirlo es simple para humanos, mientras que para las máquinas es simple interpretarlo y generarlo.
+
+>-  **Apache Solr:**  es un motor de búsquedas de código abierto que proporciona potentes funcionalidades de búsqueda y navegación por facetas, es decir, explorar la información desde diversas perspectivas. Tales funcionalidades pueden ser difíciles de implementar sobre una base de datos relacional. Solr es capaz de manejar complejos criterios de búsqueda, corrige ortografía en las consultas, permite realzar resultados (highlighting), configurar la relevancia de términos,  entre otras funcionalidades. Solr funciona como un servidor independiente de búsquedas a texto completo dentro de un contendedor de servlets.
+>
+**_Caracteristicas_**
+>
+1.  Servidor con interfaz tipo REST (interacción vía HTTP, XML, JASON, CSV, etc.)
+2.  Esquema de datos configurable.
+3.  Utiliza varios caches para agilizar las búsquedas.
+4.  Interface Web de administración.
+5.  Navegación de resultados por facetas.
+6.  Escalable a varios servidores para búsquedas distribuidas.
+7.  Módulos de importación de datos desde bases de datos, e-mail y archivos de texto enriquecido (PDF, Word, RTF).
+8.  Análisis de texto (Tokenización, normalización, etc.)
+
+
+>-  **Patrones:**
+
+
+------
+**1.2	Tecnologias usadas**
+------
+
+Estas son las siguientes tecnologias usadas:
+
+>-  **Rest Full:**
+
+>-  **Web Service:**
+ 
+
 
 ------
 **1.3	Metodologías usadas**
