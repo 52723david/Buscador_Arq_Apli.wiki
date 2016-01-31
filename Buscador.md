@@ -97,7 +97,7 @@ Estas son las siguientes tecnologias usadas:
 ------
 **2.6	Arquitectura del software**
 ------
-
+![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/Arquitectura%3FBuscador.png)
 ------
 **3.	Documento de diseño**
 ------
