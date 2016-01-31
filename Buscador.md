@@ -64,8 +64,8 @@ Estas son las siguientes tecnologias usadas:
 | -------- | -------- |
 |  [Planificacion](https://github.com/52723david/Buscador_Arq_Apli/wiki/Planificacion)   | [Documento de requerimientos](https://github.com/52723david/Buscador_Arq_Apli/wiki/Planificacion#requerimientos), [historias de usuario](https://github.com/52723david/Buscador_Arq_Apli/wiki/Planificacion#historias-de-usuario) |
 |  [Diseño](https://github.com/52723david/Buscador_Arq_Apli/wiki/Dise%C3%B1o)   | [Tarjetas CRC](https://github.com/52723david/Buscador_Arq_Apli/wiki/Dise%C3%B1o#tarjetas-crc), [diagrama de dominio](https://github.com/52723david/Buscador_Arq_Apli/wiki/Dise%C3%B1o#diagrama-de-dominio), [casos de uso](https://github.com/52723david/Buscador_Arq_Apli/wiki/Dise%C3%B1o#22---modelado-de-casos-de-uso),  [prototipos](https://github.com/52723david/Buscador_Arq_Apli/wiki/Dise%C3%B1o#prototipos)  |
-|  [Codificacion](https://github.com/52723david/Buscador_Arq_Apli/wiki/Codificacion)   | Programación e Integración   |
-|  [Pruebas](https://github.com/52723david/Buscador_Arq_Apli/wiki/Pruebas)   | Entrega de la aplicacion funcionando   |
+|  [Codificacion](https://github.com/52723david/Buscador_Arq_Apli/wiki/Codificación)   | [Programación e Integracion](https://github.com/52723david/Buscador_Arq_Apli)  |
+|  [Pruebas](https://github.com/52723david/Buscador_Arq_Apli/wiki/Pruebas)   | [Entrega de la aplicación funcionando](https://github.com/52723david/Buscador_Arq_Apli)  |
 
 ------
 **2.	Documento de diseño**
@@ -95,7 +95,7 @@ Estas son las siguientes tecnologias usadas:
 | Usuario   | Interactua con los diferentes módulos de la aplicación  | Usuario  | 
 
 
-------
+
 **Modelado de Casos de Uso**
 ------
 
@@ -126,9 +126,13 @@ Estas son las siguientes tecnologias usadas:
 ![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/especif_2.png)
 >
 ![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/especif_3.png)
+
 ------
 **2.3	Diagramas de dominio**
 ------
+>
+![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/Database.png)
+
 ------
 **2.4	Usos de patrones**
 ------
