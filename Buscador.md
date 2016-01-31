@@ -113,6 +113,34 @@ Estas son las siguientes tecnologias usadas:
 ------
 **3.4	Interfaz de usuario**
 ------
+>
+
+**Busqueda**
+>
+![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/Busqueda.png)
+
+**Registro de usuarios**
+>
+![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/Registro_Usuario.png)
+
+**Logueo con Facebook**
+>
+![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/Logeo_Facebook.png)
+
+**Resultados de busqueda**
+
+**Favoritos**
+>
+
+
+**Historial**
+>
+
+
+**compartir con Facebook**
+>
+![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/comparit.png)
+
 ------
 **3.5	Servicios**
 ------
