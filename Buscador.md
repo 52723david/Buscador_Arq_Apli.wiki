@@ -81,10 +81,51 @@ Estas son las siguientes tecnologias usadas:
 |  R4   | Registrar acciones de los usuarios   |El sistema a implementar deberá poder guardar la mayor cantidad de acciones que realice el usuario logueado en el buscador    |
 
 
-------
+
 ------
 [**2.2	Casos de uso**](https://github.com/52723david/Buscador_Arq_Apli/wiki/Modelado-de-Casos-de-Uso)
 ------
+
+**Modelado de Actores**
+------
+**Tabla de actores**
+>
+| Actor| Desscriipción | Cargo |
+| -------- | -------- | -------- | 
+| Usuario   | Interactua con los diferentes módulos de la aplicación  | Usuario  | 
+
+
+------
+**Modelado de Casos de Uso**
+------
+
+**Lista de casos de Uso**
+>
+| Id | Nombre | Descripción | Actor | Requerimiento_Id |
+| -------- | -------- | -------- | -------- | -------- |
+| 01   | Iniciar Sesión   | Ingreso del usuario al buscador.   | Usuario   |   |
+| 02   | Registrarse  | Registrarse en el buscador.   | Usuario   |    |
+| 03   | Realizar Búsquedas   | Realizar búsquedas ya sea que haya iniciado o no sesión   | Usuario   |    |
+| 04   | Marcar Favoritos   | Se podrá marcar como favorita una búsqueda que se haya realizado.  | Usuario   |  |
+| 05   | Compartir búsqueda en redes sociales   | Compartir los resultados de las búsquedas en Facebook y Twitter.  | Usuario  |    |
+| 06   | Visualizar Historial   | Mostrar las fechas y busquedas que ha realizado el usuario .  | Usuario  |   |
+
+
+**diagrama de casos de uso**
+------
+**Diagrama general**
+>
+![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/funcionamiento%20general%20del%20buscador.png)
+
+
+**especificacion de casos de uso**
+------
+>
+![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/especif_1.png)
+>
+![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/especif_2.png)
+>
+![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/especif_3.png)
 ------
 **2.3	Diagramas de dominio**
 ------
