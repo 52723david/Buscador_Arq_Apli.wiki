@@ -11,9 +11,9 @@
 ![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/Database.png)
 
 ------
-**1.1	Modelado de Actores**
+**Modelado de Actores**
 ------
-**1.1	Tabla de actores**
+**Tabla de actores**
 >
 | Actor| Desscriipción | Cargo |
 | -------- | -------- | -------- | 
@@ -21,9 +21,9 @@
 
 
 
-**2.2	Modelado de Casos de Uso**
+**Modelado de Casos de Uso**
 ------
-**2.2.1	Lista de casos de Uso**
+**Lista de casos de Uso**
 >
 | Id | Nombre | Descripción | Actor | Requerimiento_Id |
 | -------- | -------- | -------- | -------- | -------- |
