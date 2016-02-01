@@ -261,7 +261,26 @@ De igual manera se utiliza la arquitectura rest guardar en la base de datos y po
 **3.2	Construcción del proyecto**
 ------
 >
-
+Para la construcción del proyecto fue prescindible utilizar las siguientes herramientas:
+>
+_SO Ubuntu 14.04_
+>
+_Computador  1 Toshiba core i5 64 bits_
+>
+_ID net beans 8.0.2_
+>
+_Glass fish server 4.1_
+>
+_Bootstrap 3.3.6_
+>
+_Html5_
+>
+_Ccs 3_
+>
+_Motor de búsqueda de Solr_
+>
+_Jquery 1.11.1.min_
+>
 
 ------
 **3.3	Clases**
