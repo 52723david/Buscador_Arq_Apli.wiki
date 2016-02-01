@@ -67,10 +67,19 @@ En este esquema, Solr es simplemente el apoyo de la aplicación para búsquedas 
 ------
 
 Estas son las siguientes tecnologias usadas:
+>-  **Web Service:**
 
 >-  **Rest Full:**
+Un servicio web RESTful hace referencia a un servicio web que implementa la arquitectura REST.
+Un servicio web RESTful contiene lo siguiente:
 
->-  **Web Service:**
+
+* URI del recurso. Por ejemplo: http://api.servicio.com/recursos/casas/1 (esto nos daría acceso al recurso “Casa” con el ID “1″)
+* El tipo de la representación de dicho recurso. Por ejemplo, podemos devolver en nuestra cabecera “Content-type: application/json”, por lo que el cliente sabrá que el contenido de la respuesta es una cadena en formato JSON, y podrá procesarla como prefiera. El tipo es arbitrario, siendo los más comunes JSON, XML y TXT.
+* Operaciones soportadas: HTTP define varios tipos de operaciones (verbos) [3], que pueden ser GET, PUT, POST, DELETE, PURGE, entre otros. Es importante saber para que están pensados cada verbo, de modo que sean utilizados correctamente por los clientes.
+* Hipervínculos: por último, nuestra respuesta puede incluir hipervínculos hacia otras acciones que podamos realizar sobre los recursos. Normalmente se incluyen en el mismo contenido de la respuesta, así si por ejemplo, nuestra respuesta es un objeto en JSON, podemos añadir una propiedad más con los hipervínculos a las acciones que admite el objeto.
+
+
  
 
 
