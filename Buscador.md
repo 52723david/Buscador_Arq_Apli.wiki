@@ -59,7 +59,11 @@ En este esquema, Solr es simplemente el apoyo de la aplicación para búsquedas 
 >
 ![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/Apache_Solr.png)
 
->-  **Patrones:**
+>
+**Patrones:**
+>
+Los patrones de diseño son la base para la búsqueda de soluciones a problemas comunes en el desarrollo de software y otros ámbitos referentes al diseño de interacción o interfaces. Un patrón de diseño resulta ser una solución a un problema de diseño
+
 
 
 ------
@@ -194,6 +198,21 @@ Un servicio web RESTful contiene lo siguiente:
 ------
 **2.4	Usos de patrones**
 ------
+
+**_Singleton_**
+>
+![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/patron_Singleton.png)
+>
+El patrón singleton esta incluido dentro del api de logout de facebook lo que nos permite que exista una sola instancia hacia los servidores de bases de datos de facebook.
+
+>
+
+**_Facade_**
+>
+![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/Patron_Facade.png)
+>
+El patrón facade se genera de manera automática al realizar el restFull al servicio web desde la base de datos. 
+
 ------
 **2.5	Diagramas de secuencia (si fuera necesario)**
 ------
@@ -271,11 +290,11 @@ De igual manera se utiliza la arquitectura rest guardar en la base de datos y po
 
 **Favoritos**
 >
-
+![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/favoritos.jpg)
 
 **Historial**
 >
-
+![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/historial.jpg)
 
 **compartir con Facebook**
 >
@@ -286,6 +305,7 @@ De igual manera se utiliza la arquitectura rest guardar en la base de datos y po
 ------
 >
 Atraves del motor de búsqueda de Solr, se realiza peticiones HTTP para poder consultar documentos  al servidor que nos ofrece el servicio de base de dato atravez de REST permitiéndonos la recuperación de documentos en este caso tipo JSON
+
 ------
 **3.6	Funcionalidades adicionaeles**
 ------
