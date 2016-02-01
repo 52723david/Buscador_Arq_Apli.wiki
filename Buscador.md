@@ -208,10 +208,6 @@ Un servicio web RESTful contiene lo siguiente:
 **3.1	Estandares de la construccion**
 ------
 >
-------
-**3.2	Construccion del proyecto**
-------
->
 La construcción del siguiente proyecto fue realizado en la siguientes fases:
 >
 **_fase 1: Maquetado_**
@@ -242,6 +238,11 @@ Se utiliza la arquitectura de rest para marcar algún tipo de búsqueda y poster
 >
 De igual manera se utiliza la arquitectura rest guardar en la base de datos y poder visualizar los diversos tipos de actividades que un usuario a realizado.
  
+------
+**3.2	Construccion del proyecto**
+------
+>
+
 
 ------
 **3.3	Clases**
