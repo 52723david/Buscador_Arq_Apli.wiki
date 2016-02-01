@@ -239,7 +239,7 @@ Se utiliza la arquitectura de rest para marcar algún tipo de búsqueda y poster
 De igual manera se utiliza la arquitectura rest guardar en la base de datos y poder visualizar los diversos tipos de actividades que un usuario a realizado.
  
 ------
-**3.2	Construccion del proyecto**
+**3.2	Construcción del proyecto**
 ------
 >
 
@@ -284,6 +284,8 @@ De igual manera se utiliza la arquitectura rest guardar en la base de datos y po
 ------
 **3.5	Servicios**
 ------
+>
+
 ------
 **3.6	Funcionalidades adicionaeles**
 ------
