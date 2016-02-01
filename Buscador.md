@@ -255,7 +255,7 @@ De igual manera se utiliza la arquitectura rest guardar en la base de datos y po
 
 **Busqueda**
 >
-![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/Busqueda.png)
+![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/Buscador.png)
 
 **Registro de usuarios**
 >
@@ -266,6 +266,8 @@ De igual manera se utiliza la arquitectura rest guardar en la base de datos y po
 ![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/Logeo_Facebook.png)
 
 **Resultados de busqueda**
+>
+![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/Busqueda.png)
 
 **Favoritos**
 >
