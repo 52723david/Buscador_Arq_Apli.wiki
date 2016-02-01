@@ -43,6 +43,7 @@ Para el desarollo del buscador fue necesario utilizar las siguientes herramienta
 >-  **Apache Solr:**  es un motor de búsquedas de código abierto que proporciona potentes funcionalidades de búsqueda y navegación por facetas, es decir, explorar la información desde diversas perspectivas. Tales funcionalidades pueden ser difíciles de implementar sobre una base de datos relacional. Solr es capaz de manejar complejos criterios de búsqueda, corrige ortografía en las consultas, permite realzar resultados (highlighting), configurar la relevancia de términos,  entre otras funcionalidades. Solr funciona como un servidor independiente de búsquedas a texto completo dentro de un contendedor de servlets.
 >
 **_Caracteristicas_**
+>
 1.  Servidor con interfaz tipo REST (interacción vía HTTP, XML, JASON, CSV, etc.)
 2.  Esquema de datos configurable.
 3.  Utiliza varios caches para agilizar las búsquedas.
@@ -55,8 +56,8 @@ Para el desarollo del buscador fue necesario utilizar las siguientes herramienta
 **_Integracion_**
 >
 En este esquema, Solr es simplemente el apoyo de la aplicación para búsquedas y no la fuente principal de la información, que sigue siendo la base de datos, es decir, como respuesta a una búsqueda, Solr regresa un conjunto de campos entre los que se encuentra la llave primaria de los elementos que conforman los resultados. Una vez identificada la información requerida, es recuperada de la base de datos usando las llaves primarias devueltas por Solr y desplegada al usuario. (Figura 1)
-
-
+>
+![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/Apache_Solr.png)
 
 >-  **Patrones:**
 
@@ -67,6 +68,24 @@ En este esquema, Solr es simplemente el apoyo de la aplicación para búsquedas 
 
 Estas son las siguientes tecnologias usadas:
 >-  **Web Service:**
+Es un servicio ofrecido por una aplicación que expone su lógica a clientes de cualquier plataforma mediante una interfaz accesible a través de la red utilizando tecnologías (protocolos) estándar de Internet. 
+>
+_Principal ventaja_
+>
+La principal ventaja de utilizar un servicio web es que son bastante prácticos debido a que son independientes de las aplicaciones.
+
+>
+_Caracteristicas_
+>
+    Aportan interoperabilidad entre aplicaciones de software independientemente de sus propiedades o de las plataformas sobre las que se instalen.
+>
+    Los servicios Web fomentan los estándares y protocolos basados en texto, que hacen más fácil acceder a su contenido y entender su funcionamiento.
+>
+    Al apoyarse en HTTP, los servicios Web pueden aprovecharse de los sistemas de seguridad firewall sin necesidad de cambiar las reglas de filtrado.
+>
+    Permiten que servicios y software de diferentes compañías ubicadas en diferentes lugares geográficos puedan ser combinados fácilmente para proveer servicios integrados.
+>
+    Permiten la interoperabilidad entre plataformas de distintos fabricantes por medio de protocolos estándar y abiertos. Las especificaciones son gestionadas por una organización abierta, la W3C, por tanto no hay secretismos por intereses particulares de fabricantes concretos y se garantiza la plena interoperabilidad entre aplicaciones.
 
 >-  **Rest Full:**
 >
@@ -81,6 +100,7 @@ Un servicio web RESTful contiene lo siguiente:
 >
 -- Hipervínculos: por último, nuestra respuesta puede incluir hipervínculos hacia otras acciones que podamos realizar sobre los recursos. Normalmente se incluyen en el mismo contenido de la respuesta, así si por ejemplo, nuestra respuesta es un objeto en JSON, podemos añadir una propiedad más con los hipervínculos a las acciones que admite el objeto.
 >
+![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/RESFULL.png)
 
 ------
 **1.3	Metodologías usadas (XP)**
@@ -189,9 +209,40 @@ Un servicio web RESTful contiene lo siguiente:
 ------
 >
 ------
-**3.2	Construccion de proyectos**
+**3.2	Construccion del proyecto**
 ------
 >
+La construcción del siguiente proyecto fue realizado en la siguientes fases:
+>
+**_fase 1: Maquetado_**
+>
+Para realizar el maquetado de todo el proyecto se trabajo con el framework de boostrap.
+>
+**_Fase 2: Registro_**
+>
+Para esta etapa se hizo utilizando la arquitectura restfull, la que nos permite trabajar de manera mas organizada y eficiente.
+>
+**_Fase 3: Login_**
+>
+En fase del proyecto se utilizo el Api de facebook la que nos permite registrarnos de forma segura.
+>
+**_Fase 4: Busqueda_**
+>
+Se utilizo el servicio web de apache solr atraves de rest lo que que permite realizar busquedas atraves de facetas.
+>
+**_Fase 5: Compartir búsquedas_**
+>
+Se coloca un boton de compartir en cada uno de los resultados de la busqueda para que se pueda compartir la busqueda en el facebook
+>
+**_fase 6: favoritos_**
+>
+Se utiliza la arquitectura de rest para marcar algún tipo de búsqueda y posteriormente proceder a guardar en la base de datos
+>
+**_fase 7: historial_**
+>
+De igual manera se utiliza la arquitectura rest guardar en la base de datos y poder visualizar los diversos tipos de actividades que un usuario a realizado.
+ 
+
 ------
 **3.3	Clases**
 ------
