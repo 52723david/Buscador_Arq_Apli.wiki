@@ -285,7 +285,7 @@ De igual manera se utiliza la arquitectura rest guardar en la base de datos y po
 **3.5	Servicios**
 ------
 >
-
+Atraves del motor de búsqueda de Solr, se realiza peticiones HTTP para poder consultar documentos  al servidor que nos ofrece el servicio de base de dato atravez de REST permitiéndonos la recuperación de documentos en este caso tipo JSON
 ------
 **3.6	Funcionalidades adicionaeles**
 ------
