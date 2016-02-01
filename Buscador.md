@@ -107,7 +107,7 @@ Un servicio web RESTful contiene lo siguiente:
 ------
 
 **Desarrollo**
->La metodologia usada en el presente proyectoen es  XP (Programación Extrema). XP Es una metodología ágil centrada en potenciar las relaciones interpersonales como clave para el éxito en desarrollo de software, promoviendo el trabajo en equipo, preocupándose por el aprendizaje de los desarrolladores, y propiciando un buen ambiente de trabajo.
+>La metodologia usada en el presente proyecto es  XP (Programación Extrema). XP Es una metodología ágil centrada en potenciar las relaciones interpersonales como clave para el éxito en desarrollo de software, promoviendo el trabajo en equipo, preocupándose por el aprendizaje de los desarrolladores, y propiciando un buen ambiente de trabajo.
 
 **Características**
 
