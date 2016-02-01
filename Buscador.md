@@ -285,3 +285,7 @@ De igual manera se utiliza la arquitectura rest guardar en la base de datos y po
 ------
 **3.6	Funcionalidades adicionaeles**
 ------
+
+------
+**[4 Presentación](https://docs.google.com/presentation/d/1iftKqV6pdAIEOj7WDjeRfxkZ4sa0BW2ZHLPh2fVGcuE/edit#slide=id.gff299b953_0_183)	**
+------
