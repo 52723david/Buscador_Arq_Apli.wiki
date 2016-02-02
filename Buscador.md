@@ -187,13 +187,13 @@ Un servicio web RESTful contiene lo siguiente:
 >
 ![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/especif_2.png)
 >
-![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/especif_3.png)
+
 
 ------
 **2.3	Diagramas de dominio**
 ------
 >
-![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/Database.png)
+![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/BD.jpg)
 
 ------
 **2.4	Usos de patrones**
@@ -290,10 +290,6 @@ _Jquery 1.11.1.min_
 **Busqueda**
 >
 ![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/Buscador.png)
-
-**Registro de usuarios**
->
-![](https://github.com/52723david/Buscador_Arq_Apli/blob/master/NetBeansProjects/Buscador_Arq_Apli/web/boostrap/img/Registro_Usuario.png)
 
 **Logueo con Facebook**
 >
