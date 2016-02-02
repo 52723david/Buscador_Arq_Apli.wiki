@@ -15,7 +15,7 @@
 **Requerimientos  no funcionales**
 
 >
-| Codigo | Requerimientos funcionales | Descripción |
+| Codigo | Requerimientos no funcionales | Descripción |
 | -------- | -------- | -------- |
 |  R1   | Facilidad de uso | El buscador tendra una interfaz amigable al usuario  |
 |  R2   | Rendimiento  |velocidad de respuesta rápida para cada eficiente   |
