@@ -322,5 +322,7 @@ Atraves del motor de búsqueda de Solr, se realiza peticiones HTTP para poder co
 ------
 
 ------
-[**4 Presentación**](https://docs.google.com/presentation/d/1iftKqV6pdAIEOj7WDjeRfxkZ4sa0BW2ZHLPh2fVGcuE/edit#slide=id.gff299b953_0_183)
+[**4 Presentación**](http://es.slideshare.net/1990david/buscador-57805976)
+
+
 ------
