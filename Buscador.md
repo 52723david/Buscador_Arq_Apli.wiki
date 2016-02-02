@@ -165,12 +165,12 @@ Un servicio web RESTful contiene lo siguiente:
 >
 | Id | Nombre | Descripción | Actor | Requerimiento_Id |
 | -------- | -------- | -------- | -------- | -------- |
-| 01   | Iniciar Sesión   | Ingreso del usuario al buscador.   | Usuario   |   |
-| 02   | Registrarse  | Registrarse en el buscador.   | Usuario   |    |
-| 03   | Realizar Búsquedas   | Realizar búsquedas ya sea que haya iniciado o no sesión   | Usuario   |    |
-| 04   | Marcar Favoritos   | Se podrá marcar como favorita una búsqueda que se haya realizado.  | Usuario   |  |
-| 05   | Compartir búsqueda en redes sociales   | Compartir los resultados de las búsquedas en Facebook y Twitter.  | Usuario  |    |
-| 06   | Visualizar Historial   | Mostrar las fechas y busquedas que ha realizado el usuario .  | Usuario  |   |
+| 01   | Iniciar Sesión   | Ingreso del usuario al buscador.   | Usuario   | R1  |
+| 02   | Registrarse  | Registrarse en el buscador.   | Usuario   |  R1  |
+| 03   | Realizar Búsquedas   | Realizar búsquedas ya sea que haya iniciado o no sesión   | Usuario   | R1   |
+| 04   | Marcar Favoritos   | Se podrá marcar como favorita una búsqueda que se haya realizado.  | Usuario   | R2 |
+| 05   | Compartir búsqueda en redes sociales   | Compartir los resultados de las búsquedas en Facebook y Twitter.  | Usuario  |  R3  |
+| 06   | Visualizar Historial   | Mostrar las fechas y busquedas que ha realizado el usuario .  | Usuario  | R4  |
 
 
 **diagrama de casos de uso**
