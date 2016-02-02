@@ -233,27 +233,23 @@ La construcción del siguiente proyecto fue realizado en la siguientes fases:
 >
 Para realizar el maquetado de todo el proyecto se trabajo con el framework de boostrap.
 >
-**_Fase 2: Registro_**
+**_Fase 2: Login_y registro**
 >
-Para esta etapa se hizo utilizando la arquitectura restfull, la que nos permite trabajar de manera mas organizada y eficiente.
+En esta fase del proyecto se utilizo el Api de facebook la que nos permite loguearnos de forma segura y poder sacar los datos del usuario para realizar el registro.
 >
-**_Fase 3: Login_**
+**_Fase 3: Búsqueda_**
 >
-En fase del proyecto se utilizo el Api de facebook la que nos permite registrarnos de forma segura.
+Se utilizo el servicio web de apache solr atraves de rest lo que que permite realizar búsquedas atraves de facetas.
 >
-**_Fase 4: Busqueda_**
+**_Fase 4: Compartir búsquedas_**
 >
-Se utilizo el servicio web de apache solr atraves de rest lo que que permite realizar busquedas atraves de facetas.
+Se coloca un botón de compartir en cada uno de los resultados de la búsqueda para que se pueda compartir la búsqueda en el facebook
 >
-**_Fase 5: Compartir búsquedas_**
->
-Se coloca un boton de compartir en cada uno de los resultados de la busqueda para que se pueda compartir la busqueda en el facebook
->
-**_fase 6: favoritos_**
+**_fase 5: favoritos_**
 >
 Se utiliza la arquitectura de rest para marcar algún tipo de búsqueda y posteriormente proceder a guardar en la base de datos
 >
-**_fase 7: historial_**
+**_fase 6: historial_**
 >
 De igual manera se utiliza la arquitectura rest guardar en la base de datos y poder visualizar los diversos tipos de actividades que un usuario a realizado.
  
