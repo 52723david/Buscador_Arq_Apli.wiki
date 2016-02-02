@@ -15,12 +15,12 @@
 **Requerimientos  no funcionales**
 
 >
-| Codigo | Requerimientos funcionales | Descripcion |
+| Codigo | Requerimientos funcionales | Descripción |
 | -------- | -------- | -------- |
-|  R1   | Facilidad de uso | El buscador tengra una interfaz amigable al usuario  |
-|  R2   | Rendieminto  |velocidad de respuesta rapida para cada eficiente   |
-|  R3   | Disponibilidad   |El buscador estara a disponibles las 24 horas del dia   |
-|  R4   | Portabilidad   | El buscador podra ser utilizado en cualquier tipo de buscador    |
+|  R1   | Facilidad de uso | El buscador tendra una interfaz amigable al usuario  |
+|  R2   | Rendimiento  |velocidad de respuesta rápida para cada eficiente   |
+|  R3   | Disponibilidad   |El buscador estará a disponibles las 24 horas del día   |
+|  R4   | Portabilidad   | El buscador podrá ser utilizado en cualquier tipo de buscador    |
 
 ------
 **Historias de usuario**
@@ -28,10 +28,10 @@
 
 **Historia de usuario numero 1**
 >
-| Historia | Realizar busqueda | 
+| Historia | Realizar búsqueda | 
 | -------- | -------- |
 | Como | usuario  |
-|  Quiero  | poder relaizar busquedas de documentos de planes educativos | 
+|  Quiero  | poder realizar búsquedas de documentos de planes educativos | 
 |  Para   | mantenerme informado de los planes de estudio | 
 
 **Historia de usuario numero 2**
@@ -40,15 +40,21 @@
 | -------- | -------- |
 | Como | usuario  |
 |  Quiero  | registrarme | 
-|  Para   | poder realizar comentarios a busquedas de interes y poder compartir compartir los favoritos | 
+|  Para   | poder realizar comentarios a búsquedas de interés y poder compartir compartir los favoritos | 
 
 **Historia de usuario numero 3**
 >
 | Historia | Ingresar al buscador | 
 | -------- | -------- |
 | Como | usuario  |
-|  Quiero  | ingresar al buscador con usuario y contraseña o logueadome con facebook | 
+|  Quiero  | ingresar al buscador logueadome con facebook | 
 |  Para   | realizar comentarios y mantenerme en contacto con otros usuarios que compartan mis intereses| 
-
-
+>
+**Historia de usuario numero 4**
+>
+| Historia | Ingresar auditoria | 
+| -------- | -------- |
+| Como | usuario  |
+|  Quiero  | Poder ver el registro de las acciones al realizar una búsqueda | 
+|  Para   | visualizar todo lo que he realizado | 
 
